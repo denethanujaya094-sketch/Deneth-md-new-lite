@@ -35,7 +35,7 @@ async function start() {
     if (global.autoRead) await sock.readMessages([m.key])
     if (m.key.remoteJid === 'status@broadcast') {
       if (global.autoStatusView) await sock.readMessages([m.key])
-      if (global.autoStatusLike) await sock.sendMessage(m.key.remoteJid, { react: { text: global.autoStatusLike, key: m.key } })
+      if (global.autoStatusLike) { try { await sock.sendMessage(m.key.remoteJid, { react: { text: global.autoStatusLike, key: m.key } }) } catch {} }
       return
     }
     if (m.message.viewOnceMessageV2 || m.message.viewOnceMessage) {
