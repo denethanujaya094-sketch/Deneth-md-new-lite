@@ -6,5 +6,5 @@ global.antidelete = true
 global.antiviewonce = true
 global.alwaysOnline = true
 global.autoStatusView = true
-global.autoStatusLike = "❤️"
+global.autoStatusLike = false
 global.autoRead = true
