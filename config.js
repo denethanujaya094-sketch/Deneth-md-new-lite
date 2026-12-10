@@ -1,0 +1,10 @@
+global.owner = ["94772128533"]
+global.botname = "LITE BOT"
+global.ownerName = "Deneth"
+global.ownerNumber = "94772128533"
+global.antidelete = true
+global.antiviewonce = true
+global.alwaysOnline = true
+global.autoStatusView = true
+global.autoStatusLike = "❤️"
+global.autoRead = true
